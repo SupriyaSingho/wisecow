@@ -35,5 +35,4 @@ jobs:
           push: true
           tags: |
             ghcr.io/supriyasingho/wisecow:latest
-            ghcr.io/supriyasingho/wisecow:${{ github.sha
-}}
+            ghcr.io/supriyasingho/wisecow:${{ github.sha }}
