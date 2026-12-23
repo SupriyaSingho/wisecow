@@ -33,5 +33,7 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/supriyasingho/wisecow:latest
-
+          tags: |
+            ghcr.io/supriyasingho/wisecow:latest
+            ghcr.io/supriyasingho/wisecow:${{ github.sha
+}}
